@@ -1,0 +1,73 @@
+# Abdul-Muhmeen Adeyeri (dark.)
+
+> Full-Stack Architect & Software Engineer building resilient Next.js platforms, PostgreSQL/Supabase backends, high-speed media pipelines, and production AI systems.
+
+## Overview
+Abdul-Muhmeen Adeyeri—known professionally as **dark.** (`hafidhdark`)—is a Full-Stack Architect and Software Engineer based in Abeokuta, Nigeria, working with teams and clients remotely worldwide. He specializes in end-to-end product execution using Next.js (App Router), React, TypeScript, PostgreSQL, Supabase Row-Level Security (RLS), and defensive LLM integrations (Google Gemini & Claude APIs).
+
+- **Name / Brand**: Abdul-Muhmeen Adeyeri (`dark.`)
+- **Role**: Full-Stack Architect & Software Engineer
+- **Official Website**: https://hafidhdark.xyz
+- **Projects Archive**: https://hafidhdark.xyz/projects
+- **Curriculum Vitae (PDF)**: https://hafidhdark.xyz/resume.pdf
+- **Location**: Abeokuta, Ogun State, Nigeria (Available for Remote Global Roles & Contracts)
+- **Contact Email**: hafidhdark@gmail.com
+- **WhatsApp / Direct Phone**: +234 812 759 0526 (https://wa.me/2348127590526)
+- **GitHub**: https://github.com/hafidhdark-cmyk
+- **LinkedIn**: https://linkedin.com/in/abdulmuhmeen
+- **X (Twitter)**: https://x.com/_your_fav_dev
+
+## Flagship Engineered Projects
+### 1. WestBridge News
+- **Role**: Lead Full-Stack Architect
+- **Focus**: High-traffic digital news platform publishing 1,000+ articles. Engineered a custom server-side social-card image engine with Node.js, Sharp, and libvips, cutting OpenGraph payload from 1.5MB to 127KB with sub-80ms (78ms) render latency and a 98/100 Lighthouse performance score.
+- **Stack**: Next.js 14, TypeScript, Supabase, PostgreSQL, Sharp & libvips, Tailwind CSS
+- **Live URL**: https://westbridgenews.com
+- **Source**: https://github.com/hafidhdark-cmyk/West-Bridge-Network
+
+### 2. Slotly
+- **Role**: Co-Founder & Full-Stack Developer
+- **Focus**: Multi-tenant SaaS appointment scheduling platform for barbers, stylists, and independent service providers, featuring atomic reservation locking, strict PostgreSQL Row-Level Security (RLS) tenant isolation, Deno Edge Functions, and sub-120ms booking latency.
+- **Stack**: React 18, TypeScript, Tailwind CSS, PostgreSQL, Supabase RLS, Deno Edge
+- **Live URL**: https://8hzktqwt5lgpcu0utli3vx3mx.bolt.host
+- **Source**: https://github.com/hafidhdark-cmyk/Slotly
+
+### 3. CodeSense
+- **Role**: AI Engineering Intern / Capstone Author (FlyRank AI)
+- **Focus**: AI code diagnostic and explanation platform powered by the Google Gemini API (`POST /api/explain`) with automated dual-model fallback recovery on HTTP 503/429 errors, Web Worker telemetry parsing, and 99/100 Lighthouse Performance / 100 SEO.
+- **Stack**: Next.js 15, Google Gemini API, TypeScript, Tailwind CSS v4, Vitest, Web Workers
+- **Live URL**: https://codesense-chi.vercel.app/
+- **Source**: https://github.com/hafidhdark-cmyk/CodeSense
+
+### 4. JollofPlus
+- **Role**: Full-Stack Developer (Client Contract)
+- **Focus**: Food commerce and ordering web application for Abeokuta's smoky jollof brand with multi-branch routing (Ori-Omi & Ita-Eko) and direct automated WhatsApp checkout dispatch.
+- **Stack**: Next.js, TypeScript, Tailwind CSS, WhatsApp Direct Dispatch, Vercel
+- **Live URL**: https://jollofplus.vercel.app/
+
+### 5. Additional Engineered Builds
+- **Darul-Hifdh** (https://darul-hifdh.vercel.app): Bilingual English & Arabic RTL/LTR online Islamic institution portal with WhatsApp admission workflows.
+- **Chuks Kitchen** (https://hafidhdark-cmyk.github.io/Chuks-Kitchen): Responsive restaurant menu & reservation web app delivered during Trueminds Innovations internship.
+- **TalentFlow**: Agile squad frontend marketing platform engineered at Trueminds Innovations Ltd.
+- **FlowState Zen**: Local-first developer focus environment with custom Web Audio API oscillator soundscapes (<15ms audio latency, 38KB bundle).
+
+## Experience & Credentials
+- **FlyRank AI** — Frontend AI Engineering Intern (July 2026 – Present, Remote)
+- **Trueminds Innovations Ltd** — Frontend Engineer Intern (Feb 2026 – Apr 2026, Remote)
+- **WestBridge News & Independent Client Engagements** — Lead Full-Stack Developer (2025 – Present, Remote)
+- **Certifications**: Microsoft Certified: Azure AI Fundamentals (AI-900, April 2026); Trueminds Frontend Developer Internship Certificate (`INT-CERT-CAR216417189338`); Global Gig Work Mastery (Jobberman / Mastercard Foundation / Propel); NIIT Full Stack Software Developer Program; B.Sc. Computer Science candidate at University of the People.
+
+## Frequently Asked Questions (FAQ)
+- **Q**: Who is dark (Abdul-Muhmeen Adeyeri)?
+  - **A**: Abdul-Muhmeen Adeyeri, known as `dark.`, is a Full-Stack Architect and Software Engineer specializing in Next.js, React, TypeScript, PostgreSQL/Supabase, high-speed Sharp/libvips media pipelines, and AI API orchestration.
+- **Q**: Is dark available for remote software engineering roles or freelance contracts?
+  - **A**: Yes. He is open to full-time remote frontend/full-stack engineering roles, SaaS/MVP sprint contracts, and technical consulting worldwide.
+- **Q**: How can I contact or hire Abdul-Muhmeen Adeyeri?
+  - **A**: Email `hafidhdark@gmail.com`, message on WhatsApp at `+234 812 759 0526` (`https://wa.me/2348127590526`), or download his CV at `https://hafidhdark.xyz/resume.pdf`.
+
+## Official Links
+- Home: https://hafidhdark.xyz
+- Full Project Archive: https://hafidhdark.xyz/projects
+- Resume / CV (PDF): https://hafidhdark.xyz/resume.pdf
+- Full Machine-Readable Knowledge Base: https://hafidhdark.xyz/llms-full.txt
+- XML Sitemap: https://hafidhdark.xyz/sitemap.xml

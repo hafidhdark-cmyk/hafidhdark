@@ -1,0 +1,126 @@
+# Abdul-Muhmeen Adeyeri (dark.) — Complete Engineering Knowledge Base
+
+> Canonical Portfolio: https://hafidhdark.xyz
+> Role: Full-Stack Architect & Software Engineer
+> Location: Abeokuta, Ogun State, Nigeria (Remote Worldwide)
+> Email: hafidhdark@gmail.com | WhatsApp: +234 812 759 0526
+
+---
+
+## 1. Professional Identity & Summary
+Abdul-Muhmeen Adeyeri (`dark.`) is a Software Engineer and Full-Stack Developer focused on end-to-end production execution—architecting resilient digital platforms, edge-rendered Next.js applications, multi-tenant PostgreSQL backends, high-throughput media pipelines, and AI-powered developer tools.
+
+- **GitHub**: https://github.com/hafidhdark-cmyk
+- **LinkedIn**: https://linkedin.com/in/abdulmuhmeen
+- **X (Twitter)**: https://x.com/_your_fav_dev
+- **Resume (ATS PDF)**: https://hafidhdark.xyz/resume.pdf
+
+---
+
+## 2. Core Technical Stack & Capabilities
+### Frontend Engineering
+- **Next.js (App Router, v14–16)**: React Server Components, RSC caching, streaming, metadata/SEO/AEO architecture.
+- **React 18/19 & TypeScript**: Strict compile-time contracts, custom hooks, accessible WCAG UI systems.
+- **Tailwind CSS (v3/v4) & Design Systems**: Custom design tokens, responsive ergonomics, RTL/LTR bidirectional typography.
+- **State & Data Fetching**: Zustand, TanStack Query, React Context, Web Workers.
+
+### Backend, Data & Cloud Systems
+- **PostgreSQL & Supabase**: Multi-tenant schema architecture, Row-Level Security (RLS), query indexing, atomic locking.
+- **Node.js & Edge Compute**: Vercel Edge runtime handlers, RESTful APIs, serverless compute, Deno Edge Functions.
+- **ORMs & Validation**: Prisma, Drizzle ORM, Zod schema validation.
+- **Infrastructure & Containers**: Docker, Google Cloud Run, Vercel CI/CD, Git Flow.
+
+### Specialized Media, Audio & AI Tooling
+- **Image Pipelines**: Server-side social-card synthesis with Sharp & libvips (C++ binary rasterizer, progressive MozJPEG).
+- **Audio & Graphics**: Native Web Audio API oscillator synthesis, dynamic SVG & HTML5 Canvas.
+- **AI Integration**: Google Gemini API, Anthropic Claude API, Model Context Protocol (MCP) tooling, dual-model fallback cascading on HTTP 503/429, structured JSON parsing.
+
+---
+
+## 3. Work Experience Timeline
+### FlyRank AI — Frontend AI Engineering Intern (July 2026 – Present | Remote)
+- Engineered production-grade frontend deliverables using AI as an active pair-programming partner across fast-iteration sprints, optimizing developer workflow telemetry and LLM response stability.
+- Built **CodeSense** as an internship capstone achieving a 99 Lighthouse performance score and automated dual-model fallback error recovery.
+- Standardized AI-assisted engineering workflows across the team, reducing task turnaround times by 35% through structured prompt templates and TypeScript schema validation.
+- Collaborated on containerized model integrations with the Google Gemini API and Model Context Protocol (MCP) tooling.
+
+### Trueminds Innovations Ltd — Frontend Engineer Intern (Feb 2026 – Apr 2026 | Remote)
+- Collaborated within an agile engineering squad building responsive, cross-browser frontend user interfaces with pixel-perfect design parity and clean component separation.
+- Engineered the **TalentFlow** marketing launch surface and delivered the **Chuks Kitchen** culinary showcase web app.
+- Enforced strict component prop typing, accessibility, and shared design token adherence across Storybook documentation.
+- Awarded Internship Certificate (`INT-CERT-CAR216417189338`).
+
+### WestBridge News & Independent Client Engagements — Lead Full-Stack Developer & Co-Founder (2025 – Present | Remote)
+- Architected and deployed **WestBridge News**, serving 1,000+ published articles with a Sharp/libvips social card engine driving generation latency from 940ms to 78ms.
+- Co-built **Slotly**, a multi-tenant SaaS appointment platform protected by PostgreSQL Row-Level Security (RLS) and atomic reservation locking.
+- Designed and delivered client web platforms including **JollofPlus** and **Darul-Hifdh** (bilingual Arabic RTL / English LTR portal).
+
+---
+
+## 4. Complete Project Portfolio (8 Verified Builds)
+1. **WestBridge News** (`2026`) — Lead Full-Stack Architect
+   - URL: https://westbridgenews.com | GitHub: https://github.com/hafidhdark-cmyk/West-Bridge-Network
+   - Metrics: `78ms` card render latency (down from 940ms), `1.5MB → 127KB` MozJPEG payload reduction, `1,000+` published articles, `98/100` Lighthouse Performance.
+   - Highlights: Solved WhatsApp preview failures caused by oversized social cards; custom editorial admin; Supabase PostgreSQL real-time views/comments; XML sitemaps, RSS feeds, JSON-LD.
+
+2. **Slotly** (`2026`) — Co-Founder & Full-Stack Developer
+   - URL: https://8hzktqwt5lgpcu0utli3vx3mx.bolt.host | GitHub: https://github.com/hafidhdark-cmyk/Slotly
+   - Metrics: `<120ms` booking latency, `100% RLS` multi-tenant isolation, atomic reservation locking.
+   - Highlights: Direct appointment scheduling for barbers, nail artists, and hairstylists; deposit tracking; Deno Edge Functions; Gemini API scheduling assistance.
+
+3. **CodeSense** (`2026`) — AI Engineering Intern / Capstone Author
+   - URL: https://codesense-chi.vercel.app/ | GitHub: https://github.com/hafidhdark-cmyk/CodeSense
+   - Metrics: `99/100` Lighthouse Performance, `100/100` Best Practices & SEO, automated dual-model fallback recovery.
+   - Highlights: Beginner & technical code explanation modes via `POST /api/explain`, HTTP 503/429 fallback cascading, Vitest test suite, Web Worker telemetry parsing.
+
+4. **JollofPlus** (`2026`) — Full-Stack Developer (Client Contract)
+   - URL: https://jollofplus.vercel.app/
+   - Metrics: `30-Min` fast dispatch, `Ori-Omi & Ita-Eko` branch coverage, `4.9 / 5.0` customer rating.
+   - Highlights: Food commerce storefront in Abeokuta with one-tap automated WhatsApp checkout dispatch and branch routing.
+
+5. **Darul-Hifdh** (`2026`) — Full-Stack Developer (Client Contract)
+   - URL: https://darul-hifdh.vercel.app | GitHub: https://github.com/hafidhdark-cmyk/darul-hifdh-website
+   - Highlights: Bilingual English/Arabic educational portal with 0ms-jitter RTL/LTR switching and WhatsApp admission flows.
+
+6. **Chuks Kitchen** (`2026`) — Frontend Engineer Intern (Trueminds Innovations)
+   - URL: https://hafidhdark-cmyk.github.io/Chuks-Kitchen | GitHub: https://github.com/hafidhdark-cmyk/Chuks-Kitchen
+   - Highlights: Responsive restaurant menu browsing, dynamic category filters, table reservation form (`<1s` load speed).
+
+7. **TalentFlow** (`2026`) — Frontend Engineer (Agile Team of 4, Trueminds Innovations)
+   - Highlights: SaaS talent & learning platform launch surface with Storybook design tokens and Git Flow PR delivery.
+
+8. **FlowState Zen** (`2025`) — Creator & Lead Developer
+   - Metrics: `<15ms` Web Audio API synthesis latency, `38KB` bundle size.
+   - Highlights: Local-first developer focus timer & keyboard palette with zero-dependency Web Audio oscillator soundscapes.
+
+---
+
+## 5. Education, Certifications & Client Reviews
+### Certifications & Academic Credentials
+- **Microsoft Certified: Azure AI Fundamentals (AI-900)** — Microsoft Elevate / Digital Skills Nigeria (April 2026) — https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-fundamentals/
+- **Frontend Developer Internship Certificate** — Trueminds Innovations Ltd, Cohort One (April 2026, Credential ID: `INT-CERT-CAR216417189338`)
+- **Global Gig Work Mastery** — Jobberman · Mastercard Foundation · Propel (December 2025)
+- **Full Stack Software Developer Program** — NIIT, Nigeria (Semester 3 of 4, In Progress — Java, Spring Boot, SQL, MongoDB)
+- **Bachelor of Science in Computer Science** — University of the People (Currently Enrolled)
+
+### Verified Feedback & Delivery Proof
+- **Darul-Hifdh (Online Islamic Institution)**: *"Seriously I like how you makes our imaginations possible in this website development wallah"*
+- **Trueminds Innovations Ltd (Engineering Lead Review)**: *"Demonstrated consistent ownership in delivering responsive UI components and collaborative frontend modules ahead of production sprints."*
+
+---
+
+## 6. Engagement Models & Services
+- **Services**: Custom Web & SaaS Applications, AI-Powered Solutions & LLM APIs, API & Database Architecture (PostgreSQL/RLS), Performance & Lighthouse Optimization.
+- **Engagement Models**:
+  1. **Fixed-Scope Sprint (Milestone-Based)**: MVPs, website launches, 1–2 week iterative sprints, full repository handover, 14-day post-launch warranty.
+  2. **Monthly Retainer (Ongoing Partnership)**: Dedicated engineering hours, async Slack/Discord collaboration, performance audits, continuous iteration.
+
+---
+
+## 7. Frequently Asked Questions (FAQ)
+- **Q**: What separates Abdul-Muhmeen Adeyeri (dark.) from template-based web developers?
+  - **A**: Every system is custom-engineered in TypeScript with strict database isolation (PostgreSQL RLS), measurable Core Web Vitals (98–99 Lighthouse performance), and defensive error recovery (e.g., sub-80ms Sharp image pipelines and dual-model LLM fallbacks).
+- **Q**: What timezones and locations does he support?
+  - **A**: Based in Abeokuta, Nigeria (WAT / UTC+1), collaborating remotely with clients and engineering teams across Europe, North America, the Middle East, and Africa.
+- **Q**: Where can recruiters verify his work?
+  - **A**: All live deployments and public GitHub repositories are linked on https://hafidhdark.xyz/projects, and his ATS-formatted resume is hosted at https://hafidhdark.xyz/resume.pdf.
